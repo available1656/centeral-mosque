@@ -1,0 +1,340 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #949b8a;
+    color: #333;
+    line-height: 1.7;
+}
+
+header {
+    background: #07543c;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 28px;
+}
+
+nav {
+    margin-top: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 8px; 
+    font-weight: bold;
+    display: inline-block;
+}
+
+nav a:hover {
+    color: #f5d36a;
+}
+
+
+.hero {
+    background-image:
+        linear-gradient(
+            rgba(0, 0, 0, 0.45),
+            rgba(0, 0, 0, 0.45)
+        ),
+        url("images/mosque.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    min-height: 500px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    padding: 40px 20px;
+}
+
+.hero h2 {
+    color: white;
+    font-size: 40px;
+
+}
+
+.hero p {
+    max-width: 650px;
+}
+
+.container {
+    max-width: 1000px;
+    margin: auto;
+    padding: 40px 20px;
+}
+
+h2 {
+    color: #07543c;
+    margin-bottom: 20px;
+}
+
+h3 {
+    color: #9cfddf;
+    margin-bottom: 30px;
+}
+
+.card {
+    background: rgb(207, 183, 46);
+    padding: 33px;
+    margin: 20px 0;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px #00000012;
+}
+
+.button {
+    display: inline-block;
+    background: #e2b944;
+    color: #153d2d;
+    padding: 10px 20px;
+    margin-top: 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 15px;
+}
+
+.gallery img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+button {
+    background: #07543c;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+footer {
+    background: #063c2c;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+@media (max-width: 600px) {
+    nav a {
+        margin: 5px;
+        font-size: 14px;
+    }
+
+    .hero h2 {
+        font-size: 26px;
+    }
+}
+/* Welcome text animation */
+.hero h2 {
+    animation: slideDown 1.5s ease;
+}
+
+/* Paragraph animation */
+.hero p {
+    animation: fadeIn 2s ease;
+}
+
+/* Learn More button animation */
+.hero .button {
+    animation: slideUp 2s ease;
+    transition: transform 0.3s ease;
+}
+
+/* Button movement when touched */
+.hero .button:hover {
+    transform: scale(1.1);
+}
+
+/* Animation definitions */
+@keyframes slideDown {
+    from {
+        opacity: 0;
+        transform: translateY(-50px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(50px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Falling Quran animation */
+
+.hero {
+    position: relative;
+    overflow: hidden;
+}
+
+.quran-rain {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    overflow: hidden;
+}
+
+.quran-rain span {
+    position: absolute;
+    top: -60px;
+    font-size: 30px;
+    animation: falling 8s linear infinite;
+}
+
+/* Different falling positions */
+
+.quran-rain span:nth-child(1) {
+    left: 5%;
+    animation-delay: 0s;
+}
+
+.quran-rain span:nth-child(2) {
+    left: 15%;
+    animation-delay: 2s;
+}
+
+.quran-rain span:nth-child(3) {
+    left: 25%;
+    animation-delay: 4s;
+}
+
+.quran-rain span:nth-child(4) {
+    left: 35%;
+    animation-delay: 1s;
+}
+
+.quran-rain span:nth-child(5) {
+    left: 45%;
+    animation-delay: 3s;
+}
+
+.quran-rain span:nth-child(6) {
+    left: 55%;
+    animation-delay: 5s;
+}
+
+.quran-rain span:nth-child(7) {
+    left: 65%;
+    animation-delay: 2s;
+}
+
+.quran-rain span:nth-child(8) {
+    left: 75%;
+    animation-delay: 4s;
+}
+
+.quran-rain span:nth-child(9) {
+    left: 85%;
+    animation-delay: 1s;
+}
+
+.quran-rain span:nth-child(10) {
+    left: 95%;
+    animation-delay: 3s;
+}
+
+.quran-rain span:nth-child(11) {
+    left: 40%;
+    animation-delay: 6s;
+}
+
+.quran-rain span:nth-child(12) {
+    left: 80%;
+    animation-delay: 7s;
+}
+
+/* Falling movement */
+
+@keyframes falling {
+    0% {
+        transform: translateY(-60px) rotate(0deg);
+        opacity: 0;
+    }
+
+    10% {
+        opacity: 1;
+    }
+
+    100% {
+        transform: translateY(550px) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+.search-box {
+    text-align: center;
+    margin: 25px;
+}
+
+.search-box input {
+    padding: 12px;
+    width: 250px;
+    border: 2px solid green;
+    border-radius: 5px;
+}
+
+.search-box button {
+    padding: 12px 20px;
+    background-color: green;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.search-box button:hover {
+    background-color: darkgreen;
+}
